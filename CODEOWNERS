@@ -1,0 +1,5 @@
+# Default code owners
+* @ankita99-ui
+
+# GitHub workflow ownership
+.github/workflows/* @ankita99-ui
